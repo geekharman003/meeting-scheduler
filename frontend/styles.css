@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* time slots container styles */
+#timeslots-container {
+  display: flex;
+}
+
+#available-time-slots-container {
+  padding: 1rem;
+}
+
+.time-slot {
+  width: 200px;
+  height: 50px;
+  text-align: center;
+  border: 1px solid black;
+  margin-bottom: 0.5rem;
+}
+
+.time-slot:hover {
+  background-color: black;
+  color: white;
+  transition: all 0.5s;
+  cursor: pointer;
+}
+
+.no-of-available-slots {
+  color: green;
+}
+
+#booking-form {
+  margin-top: 1rem;
+  margin-left: 1rem;
+  border: 2px dotted blue;
+  padding: 1rem;
+  max-width: 200px;
+}
+
+@media screen and (max-width: 480px) {
+  #timeslots-container {
+    flex-direction: column;
+  }
+}
