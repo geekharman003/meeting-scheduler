@@ -4,6 +4,14 @@
   box-sizing: border-box;
 }
 
+body {
+  font-family: "Nunito Sans", sans-serif;
+}
+
+button {
+  cursor: pointer;
+}
+
 /* time slots container styles */
 #timeslots-container {
   display: flex;
@@ -21,10 +29,10 @@
   margin-bottom: 0.5rem;
 }
 
-.time-slot:hover {
-  background-color: black;
-  color: white;
-  transition: all 0.5s;
+.time-slot:hover{
+  /* background-color: black; */
+  /* color: white; */
+  /* transition: all 0.5s; */
   cursor: pointer;
 }
 
@@ -35,13 +43,56 @@
 #booking-form {
   margin-top: 1rem;
   margin-left: 1rem;
-  border: 2px dotted blue;
+  border: 2px solid black;
   padding: 1rem;
   max-width: 200px;
+  display: none;
+}
+
+#booking-form button {
+  background-color: #4617ee;
+  color: white;
+  border: none;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
 }
 
 @media screen and (max-width: 480px) {
   #timeslots-container {
     flex-direction: column;
+  }
+}
+
+/* scheduled meetings container styles */
+#scheduled-meetings-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.scheduled-meetings-details {
+  background-color: aliceblue;
+  padding: 0.5rem;
+  border-radius: 10px;
+}
+
+.cancel-meeting-btn {
+  background-color: rgb(231, 64, 84);
+  color: white;
+  border: none;
+  padding: 0.5rem;
+  font: inherit;
+}
+
+@media screen and (max-width: 768px) {
+  #scheduled-meetings-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 480px) {
+  #scheduled-meetings-container {
+    grid-template-columns: repeat(1, 1fr);
   }
 }

@@ -4,6 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Meeting Scheduler</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -11,7 +17,7 @@
       <div id="timeslots-container">
         <div id="available-time-slots-container"></div>
         <div id="slot-booking-container">
-          <form id="booking-form">
+          <form id="booking-form" onsubmit="handleFormSubmit(event)">
             <label for="name">Name:</label>
             <br />
             <input type="text" id="name" name="name" required />
@@ -24,6 +30,10 @@
             <button type="submit">Submit</button>
           </form>
         </div>
+      </div>
+      <div>
+        <h3>Scheduled Meetings</h3>
+        <div id="scheduled-meetings-container"></div>
       </div>
     </div>
     <script

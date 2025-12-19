@@ -3,10 +3,11 @@ const app = express();
 const cors = require("cors");
 const meetingRoutes = require("./routes/meetingRoutes");
 const db = require("./utils/db-connection");
-const TimeSlots = require("./models/timeSlots");
+require("./models");
 const PORT = 3000;
 
 app.use(cors());
+app.use(express.json());
 app.use("/meetings", meetingRoutes);
 
 db.sync()
